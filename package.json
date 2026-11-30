@@ -10,7 +10,7 @@
     "build:artifact": "node scripts/build-artifact.mjs"
   },
   "dependencies": {
-    "@upstash/redis": "^1.39.0",
+    "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
     "three": "0.160.1"
   },
